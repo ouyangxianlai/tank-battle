@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>坦克大战</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hero">
+        <h1>坦克大战</h1>
+        <p class="subtitle">原生 HTML + Canvas 的单人坦克小游戏</p>
+      </header>
+
+      <section class="hud" aria-label="游戏状态">
+        <div class="hud-item">
+          <span class="label">状态</span>
+          <strong id="game-status">准备开始</strong>
+        </div>
+        <div class="hud-item">
+          <span class="label">生命</span>
+          <strong id="player-lives">3</strong>
+        </div>
+        <div class="hud-item">
+          <span class="label">敌人</span>
+          <strong id="enemy-count">0</strong>
+        </div>
+      </section>
+
+      <section class="game-shell">
+        <canvas
+          id="game-canvas"
+          width="832"
+          height="576"
+          aria-label="坦克大战游戏画布"
+        ></canvas>
+        <div class="overlay-note">
+          <p>移动：WASD / 方向键</p>
+          <p>射击：空格</p>
+          <p>开始 / 重开：Enter / R</p>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
